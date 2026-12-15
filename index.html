@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>t0bn1k · Tobias</title>
+<meta name="description" content="Tobias (@t0bn1k) – Online-Visitenkarte">
+<meta name="theme-color" content="#0B0D11">
+<meta property="og:title" content="t0bn1k · Tobias">
+<meta property="og:description" content="Online-Visitenkarte von @t0bn1k">
+<meta property="og:url" content="https://t0bn1k.xyz/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1116'/%3E%3Cpath d='M8 11l6 5-6 5' fill='none' stroke='%237EE787' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 22h8' stroke='%23E6EDF3' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<main class="page">
+  <section class="term" aria-label="Terminal">
+    <header class="term__bar">
+      <span class="dot dot--r" aria-hidden="true"></span>
+      <span class="dot dot--y" aria-hidden="true"></span>
+      <span class="dot dot--g" aria-hidden="true"></span>
+      <span class="term__title">tobias@t0bn1k.xyz</span>
+    </header>
+
+    <div class="term__body" id="history" aria-live="polite">
+      <div class="entry">
+        <p class="out out--bright">Willkommen auf t0bn1k.xyz</p>
+        <p class="out out--dim only-js">Tippe <span class="kbd">help</span> oder wähle unten einen Befehl.</p>
+      </div>
+
+      <div class="entry">
+        <p class="cmd"><span class="arrow">➜</span> <span class="tilde">~</span> whoami</p>
+        <h1 class="name">Tobias</h1>
+        <p class="out out--accent">@t0bn1k</p>
+      </div>
+
+      <div class="entry">
+        <p class="cmd"><span class="arrow">➜</span> <span class="tilde">~</span> cat skills.txt</p>
+        <ul class="tags">
+          <li>SharePoint Online</li>
+          <li>Microsoft 365</li>
+          <li>Intune</li>
+          <li>KI-Agenten</li>
+          <li>Fotografie</li>
+          <li>Grafikdesign</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <p class="cmd"><span class="arrow">➜</span> <span class="tilde">~</span> ls -l ./links</p>
+        <ul class="links">
+          <li><a href="https://github.com/t0bn1k" rel="me noopener"><span class="dir">github/</span><span class="target">github.com/t0bn1k</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <form class="term__prompt only-js" id="prompt" autocomplete="off">
+      <div class="chips" id="chips"></div>
+      <div class="input">
+        <span class="arrow" aria-hidden="true">➜</span>
+        <label for="cmd" class="sr-only">Befehl eingeben</label>
+        <input id="cmd" name="cmd" type="text" spellcheck="false" autocapitalize="off" placeholder="Befehl tippen, z. B. help">
+      </div>
+    </form>
+  </section>
+
+  <footer class="foot">deployed via GitHub Pages · t0bn1k.xyz</footer>
+</main>
+<script src="shell.js" defer></script>
+</body>
+</html>

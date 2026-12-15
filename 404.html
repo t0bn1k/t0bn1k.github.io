@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · t0bn1k</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="page">
+  <section class="term" aria-label="Terminal">
+    <header class="term__bar">
+      <span class="dot dot--r" aria-hidden="true"></span>
+      <span class="dot dot--y" aria-hidden="true"></span>
+      <span class="dot dot--g" aria-hidden="true"></span>
+      <span class="term__title">tobias@t0bn1k.xyz</span>
+    </header>
+    <div class="term__body" style="min-height: 0">
+      <div class="entry">
+        <p class="cmd"><span class="arrow">➜</span> <span class="tilde">~</span> cd <span id="path">diese-seite</span></p>
+        <h1 class="out out--warn" style="margin: 0; font-size: inherit; font-weight: 400">cd: no such file or directory (404)</h1>
+      </div>
+      <div class="entry">
+        <p class="cmd"><span class="arrow">➜</span> <span class="tilde">~</span> cd ~</p>
+        <ul class="links"><li><a href="/"><span class="dir">~/</span><span class="target">zurück zur Startseite</span></a></li></ul>
+      </div>
+    </div>
+  </section>
+</main>
+<script>document.getElementById('path').textContent = decodeURIComponent(location.pathname).replace(/^\//, '') || 'diese-seite';</script>
+</body>
+</html>
