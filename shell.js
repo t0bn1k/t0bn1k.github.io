@@ -32,7 +32,7 @@
     },
     whoami: function () { return [text('Tobias', 'out--bright'), text('@t0bn1k', 'out--accent')]; },
     skills: function () {
-      return [text('SharePoint Online · Microsoft 365'), text('Intune · KI-Agenten'), text('Fotografie · Grafikdesign')];
+      return [text('TypeScript · PHP · Vue'), text('JavaScript · Python · Lua'), text('HTML · CSS · Shell')];
     },
     links: function () { return LINKS; },
     sudo: function () { return [text('Netter Versuch. Dieser Vorfall wird gemeldet.', 'out--warn')]; },
