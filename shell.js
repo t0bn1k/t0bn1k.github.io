@@ -4,8 +4,8 @@
 
   // E-Mail-Adresse optional eintragen (wird zerlegt, damit Bots sie nicht direkt finden),
   // z. B. EMAIL_USER = 'hallo', EMAIL_DOMAIN = 't0bn1k.xyz'. Leer = kein Mail-Eintrag.
-  var EMAIL_USER = '';
-  var EMAIL_DOMAIN = '';
+  var EMAIL_USER = 'hello';
+  var EMAIL_DOMAIN = 't0bn1k.xyz';
 
   var history = document.getElementById('history');
   var form = document.getElementById('prompt');
