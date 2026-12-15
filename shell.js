@@ -2,11 +2,6 @@
 (function () {
   'use strict';
 
-  // E-Mail-Adresse optional eintragen (wird zerlegt, damit Bots sie nicht direkt finden),
-  // z. B. EMAIL_USER = 'hallo', EMAIL_DOMAIN = 't0bn1k.xyz'. Leer = kein Mail-Eintrag.
-  var EMAIL_USER = 'hello';
-  var EMAIL_DOMAIN = 't0bn1k.xyz';
-
   var history = document.getElementById('history');
   var form = document.getElementById('prompt');
   var input = document.getElementById('cmd');
@@ -17,8 +12,11 @@
   function link(t, href) { return { t: t, href: href }; }
 
   var LINKS = [link('github → github.com/t0bn1k', 'https://github.com/t0bn1k')];
-  if (EMAIL_USER && EMAIL_DOMAIN) {
-    var mail = EMAIL_USER + '@' + EMAIL_DOMAIN;
+  // Die Mail-Adresse steht nur als HTML-Zeichenreferenzen in index.html
+  // (wie beim Plugin email-obfuscate). Der Browser hat sie dort schon dekodiert.
+  var mailLink = document.querySelector('.links a[href^="mailto:"]');
+  if (mailLink) {
+    var mail = mailLink.getAttribute('href').slice(7);
     LINKS.push(link('mail   → ' + mail, 'mailto:' + mail));
   }
 
